@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Games</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>My Video Games</h1>
+
+    <% games.forEach(game => { %>
+
+        <h2><%= game.name %></h2>
+
+        <img src="<%= game.image %>" width="250" alt="Game image">
+
+        <p>Rating: <%= game.rating %>/10</p>
+        <p>Status: <%= game.status %></p>
+        <p>Release Date: <%= game.releaseDate %></p>
+        <p>Genre: <%= game.genre %></p>
+
+        <hr>
+
+    <% }); %>
+
+    <form action="/removeGames" method="POST">
+        <input type="submit" value="Remove All Games">
+    </form>
+
+    <br>
+
+    <a href="/">HOME</a>
+
+    <p>Game data provided by <a href="https://rawg.io/">RAWG</a></p>
+</body>
+</html>

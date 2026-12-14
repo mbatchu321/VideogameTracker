@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body {
+    background-color: #182230;
+    color: white;
+    font-size: 18px;
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: lightblue;
+    font-size: 32px;
+}
+
+a {
+    color: lightblue;
+}
+
+input, select {
+    font-size: 16px;
+    padding: 8px;
+}
+
+input[type="submit"] {
+    background-color: lightblue;
+    color: black;
+}
+
+hr {
+    width: 60%;
+}
+
+input, select {
+    font-size: 16px;
+    padding: 8px;
+}
+
+input[type="submit"] {
+    background-color: lightblue;
+    color: black;
+}
+
+hr {
+    width: 60%;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Game Added</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Game Successfully Added!</h1>
+
+    <h2><%= game.name %></h2>
+
+    <img src="<%= game.image %>" width="300" alt="Game image">
+
+    <p>Rating: <%= game.rating %>/10</p>
+    <p>Status: <%= game.status %></p>
+    <p>Release Date: <%= game.releaseDate %></p>
+    <p>Genre: <%= game.genre %></p>
+
+    <a href="/addGame">Add Another Game</a>
+
+    <br><br>
+
+    <a href="/">HOME</a>
+
+    <p>Game data provided by <a href="https://rawg.io/">RAWG</a></p>
+</body>
+</html>
